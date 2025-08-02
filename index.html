@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="wrapper">
+            <header>
+                <div class="container">
+                    <h1>Online Shop</h1>
+                    <button class="btn add-btn">Добавить</button>
+                </div>
+            </header>
+            <main>
+                <div class="container">
+                    <div class="cards"></div>
+                </div>
+            </main>
+            <footer>
+                <div class="container">
+                    <p>2025, Online Shop. &copy; All Rights Reserved.</p>
+                </div>
+            </footer>
+        </div>
+
+        <!-- модальное окно добавления/изменения товара -->
+        <div class="modal add-edit-modal">
+            <div class="container">
+                <div class="modal-header">
+                    <h5>Добавление товара</h5>
+                    <button class="btn close-modal-btn">X</button>
+                </div>
+                <form>
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="productTitleInput"
+                    />
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="productDescInput"
+                    />
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="productPriceInput"
+                    />
+                    <input
+                        type="file"
+                        class="form-control"
+                        id="productImageInput"
+                    />
+                    <button type="submit" class="btn save-btn">
+                        Сохранить
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <script src="index.js"></script>
+    </body>
+</html>
